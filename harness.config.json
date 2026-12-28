@@ -17,7 +17,7 @@
   ],
   "git": {
     "host": "github.com",
-    "default_account": null,
+    "default_account": "devhardiyanto",
     "services": {}
   },
   "remap": {
@@ -40,14 +40,21 @@
     "auto_import": true,
     "retention_days": 90,
     "service_agents": {},
-    "path_agents": {}
+    "path_agents": {
+      "servel/src": "hana-fe",
+      "servel/public": "hana-fe",
+      "servel/src-tauri": "nikola-be",
+      "servel/.github/workflows": "kofi-ops"
+    }
   },
   "qa": {
     "services": {}
   },
   "knowledge_check": {
     "stale_commits": 30,
-    "baseline": {}
+    "baseline": {
+      "servel": "main"
+    }
   },
   "learn": {
     "memory_chars": 3000,
