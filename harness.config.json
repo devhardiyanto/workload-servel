@@ -1,0 +1,58 @@
+{
+  "harness_version": "2.16.1",
+  "project": "servel",
+  "root_branch": "main",
+  "layout": "multi-repo",
+  "services_dir": "source-code",
+  "services": [
+    "servel"
+  ],
+  "protected_branches": [
+    "main",
+    "master",
+    "develop",
+    "production",
+    "staging",
+    "release/*"
+  ],
+  "git": {
+    "host": "github.com",
+    "default_account": null,
+    "services": {}
+  },
+  "remap": {
+    "legacy_months": 2
+  },
+  "tui": {
+    "statusline": true,
+    "theme": "kapsul",
+    "max_width": 120,
+    "background": "dark"
+  },
+  "update": {
+    "autoPush": false
+  },
+  "antislop": {
+    "mode": "during"
+  },
+  "metrics": {
+    "enabled": true,
+    "auto_import": true,
+    "retention_days": 90,
+    "service_agents": {},
+    "path_agents": {}
+  },
+  "qa": {
+    "services": {}
+  },
+  "knowledge_check": {
+    "stale_commits": 30,
+    "baseline": {}
+  },
+  "learn": {
+    "memory_chars": 3000,
+    "user_chars": 1500,
+    "skill_unused_days": 60,
+    "fact_unused_days": 120
+  }
+}

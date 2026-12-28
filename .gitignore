@@ -1,1 +1,11 @@
 /source-code/
+
+# harness
+.harness-staging/
+.harness-backup-*/
+.harness/
+.claude/audit/
+.claude/state/
+.claude/worktrees/
+.claude/settings.local.json
+CLAUDE.local.md
