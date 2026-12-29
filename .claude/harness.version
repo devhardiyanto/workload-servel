@@ -1,6 +1,7 @@
 {
-  "version": "2.16.1",
-  "installed_at": "2026-12-28T07:28:32.734Z",
+  "version": "2.16.2",
+  "installed_at": "2026-12-29T15:03:41.254Z",
   "installer_repo": "devhardiyanto/agent-harness",
-  "mode": "new"
+  "mode": "update",
+  "previous": "2.16.1"
 }
