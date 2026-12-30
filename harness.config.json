@@ -1,5 +1,5 @@
 {
-  "harness_version": "2.16.2",
+  "harness_version": "2.16.3",
   "project": "servel",
   "root_branch": "main",
   "layout": "multi-repo",

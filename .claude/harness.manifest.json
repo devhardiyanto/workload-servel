@@ -1,5 +1,5 @@
 {
-  "version": "2.16.2",
+  "version": "2.16.3",
   "files": [
     ".claude/agents/freya-dba.md",
     ".claude/agents/hana-fe.md",
@@ -39,6 +39,7 @@
     ".claude/hooks/metrics-discover.mjs",
     ".claude/hooks/metrics-identity.mjs",
     ".claude/hooks/metrics-lifecycle.mjs",
+    ".claude/hooks/metrics-lines.mjs",
     ".claude/hooks/metrics-path.mjs",
     ".claude/hooks/metrics-report.mjs",
     ".claude/hooks/metrics-review.mjs",
